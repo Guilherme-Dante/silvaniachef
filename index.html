@@ -251,11 +251,30 @@
         }
 
         .intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 56px;
+            align-items: start;
             margin-bottom: 56px
         }
 
         .intro p {
             color: var(--muted)
+        }
+
+        .intro h3 {
+            font-size: clamp(22px, 2.6vw, 26px);
+            font-weight: 800;
+            margin: 24px 0 14px
+        }
+
+        .intro .checks {
+            margin: 0 0 24px;
+            color: var(--muted)
+        }
+
+        .intro .checks strong {
+            color: var(--ink)
         }
 
         .duo {
@@ -394,6 +413,7 @@
 
             .hero .hero-grid,
             .sobre .wrap,
+            .intro,
             .duo {
                 grid-template-columns: 1fr;
                 gap: 32px
@@ -470,9 +490,20 @@
         <section class="servico" id="servico">
             <div class="wrap">
                 <div class="intro">
+                    <h2>Gastronomia personalizada e cuidado em cada detalhe.</h2>
                     <div>
                         <p>Meu trabalho é transformar a rotina alimentar da sua família, levando até sua casa uma
                             experiência gastronômica personalizada.</p>
+                        <h3>Conheça meus serviços:</h3>
+                        <ul class="checks">
+                            <li><strong>Mini jantares exclusivos:</strong> experiências gastronômicas especiais em sua
+                                casa.</li>
+                            <li><strong>Eventos e experiências gastronômicas</strong></li>
+                            <li><strong>Preparação de refeições semanais:</strong> cardápios personalizados, preparados
+                                e organizados na sua residência.</li>
+                            <li><strong>Marmitas saudáveis e personalizadas</strong></li>
+                            <li><strong>Comidas congeladas:</strong> para facilitar o seu dia a dia.</li>
+                        </ul>
                         <p>Vou até a sua residência para planejar, preparar e organizar refeições para a semana,
                             respeitando suas preferências, necessidades e hábitos alimentares.</p>
                         <p>Você ganha tempo, organização e tranquilidade para aproveitar melhor o seu dia. A solução
